@@ -1,6 +1,6 @@
 cask "rendu" do
-  version "0.11.3"
-  sha256 "9f79af45c263adfa6f36a369e13f6a676a45caa4a8ae0aba34a4b2a45a9128e3"
+  version "0.11.4"
+  sha256 "bfd42b7c47cae5802bc4aedb7bfd312f5449f274322994a734f606e326df8f6f"
 
   url "https://github.com/kashioka/Rendu/releases/download/v#{version}/Rendu_#{version}_aarch64.dmg"
   name "Rendu"
